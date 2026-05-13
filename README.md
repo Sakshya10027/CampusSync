@@ -49,7 +49,7 @@ CampusSync/
 ## 💻 Run Locally
 Clone the repo:
 ```bash
-git clone https://github.com/Sakshya2005/CampusSync.git
+git clone https://github.com/Sakshya10027/CampusSync.git
 ```
 Open `index.html` in browser or use a local server.
 
